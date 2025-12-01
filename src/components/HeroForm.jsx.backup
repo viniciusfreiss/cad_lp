@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBA Liderança e Gestão 4.0 | PUCRS Online</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Desenvolva as habilidades de liderança mais requisitadas pelo mercado com grandes nomes do mundo dos negócios.">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container text-center hero-content">
+            <h1>
+                <span>PROTOCOLO DE LIDERANÇA</span>
+                MBA EM LIDERANÇA E GESTÃO 4.0
+            </h1>
+            <p>Um caminho estruturado para transformar sua carreira, alinhar suas ações e construir uma gestão de alta performance.</p>
+            <a href="#oferta" class="btn">QUERO GARANTIR MINHA VAGA</a>
+        </div>
+    </header>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">O QUE VOCÊ VAI DOMINAR</h2>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Liderança Exponencial</h3>
+                    <p>Aprenda a liderar em cenários de incerteza e mudança acelerada com técnicas avançadas de gestão.</p>
+                </div>
+                <div class="card">
+                    <h3>Gestão de Pessoas 4.0</h3>
+                    <p>Estratégias para engajar times remotos e híbridos, focando em produtividade e bem-estar.</p>
+                </div>
+                <div class="card">
+                    <h3>Inteligência Emocional</h3>
+                    <p>Desenvolva a soft skill mais valorizada do mercado para tomar decisões assertivas sob pressão.</p>
+                </div>
+                <div class="card">
+                    <h3>Inovação Corporativa</h3>
+                    <p>Como implementar cultura de inovação e intraempreendedorismo na sua empresa.</p>
+                </div>
+                <div class="card">
+                    <h3>Data Driven Decision</h3>
+                    <p>Tome decisões baseadas em dados e não em "achismos". Domine a análise de métricas.</p>
+                </div>
+                <div class="card">
+                    <h3>Negociação Complexa</h3>
+                    <p>Técnicas de Harvard para fechar grandes acordos e gerenciar conflitos estratégicos.</p>
+                </div>
+                <div class="card">
+                    <h3>Marketing Estratégico</h3>
+                    <p>Entenda como posicionar sua marca pessoal e corporativa na era digital.</p>
+                </div>
+                <div class="card">
+                    <h3>Finanças para Líderes</h3>
+                    <p>Domine o P&L e saiba como suas decisões impactam o resultado financeiro do negócio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentor Section -->
+    <section class="mentor">
+        <div class="container mentor-container">
+            <div class="mentor-image">
+                <!-- Placeholder for Mentor Image - Using a generic professional image -->
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80" alt="Mentor PUCRS Online">
+            </div>
+            <div class="mentor-content">
+                <h2>GRANDES NOMES</h2>
+                <h3>DO MERCADO GLOBAL</h3>
+                <div class="mentor-bio">
+                    <p>Aprenda com quem faz. Na PUCRS Online, seus professores são líderes de grandes empresas como Google, Amazon, Nubank e XP Investimentos.</p>
+                    <p>Conecte-se com a realidade do mercado através de aulas ministradas por quem vive os desafios da gestão moderna diariamente.</p>
+                    <p><strong>+ Networking qualificado</strong></p>
+                    <p><strong>+ Certificação reconhecida pelo MEC</strong></p>
+                </div>
+                <a href="#oferta" class="btn">CONHECER O CORPO DOCENTE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Offer Section -->
+    <section id="oferta" class="cta-section">
+        <div class="container">
+            <h2 class="section-title">GARANTA SUA EVOLUÇÃO AGORA</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 20px;">Acesso completo ao MBA + Mentoria Exclusiva</p>
+            
+            <div class="price-tag">
+                <span>12x de</span> R$ 399,00
+            </div>
+            
+            <a href="#" class="btn" style="padding: 20px 50px; font-size: 1.3rem;">MATRICULE-SE AGORA</a>
+            <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.8;">Garantia incondicional de 7 dias</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2025 PUCRS Online. Todos os direitos reservados.</p>
+            <p style="margin-top: 10px; font-size: 0.8rem; opacity: 0.5;">Política de Privacidade | Termos de Uso</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-pucrs-primary text-pucrs-text font-montserrat antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-pucrs-gold to-yellow-400 hover:from-yellow-400 hover:to-pucrs-gold text-black font-bold py-4 px-8 rounded-lg transition-all duration-300 uppercase tracking-wider shadow-lg shadow-pucrs-gold/50 hover:shadow-2xl hover:shadow-pucrs-gold/70 hover:-translate-y-1 hover:scale-105;
+  }
+
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-pucrs-gold via-yellow-300 to-pucrs-gold bg-clip-text text-transparent;
+  }
+
+  .glow-effect {
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5), 0 0 40px rgba(255, 215, 0, 0.3);
+  }
+}
